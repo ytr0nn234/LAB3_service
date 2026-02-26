@@ -4,7 +4,7 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class financeService {
-    // simple percent calc
+    // simple percent calculator
     public double calculateSimpleInterest(double principal, double rate) {
         return (principal * rate) / 100;
     }
